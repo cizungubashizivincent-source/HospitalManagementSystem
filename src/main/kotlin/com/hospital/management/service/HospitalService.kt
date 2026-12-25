@@ -88,7 +88,7 @@ class HospitalService(private val repository: HospitalRepository) {
 
         val billId = "BILL-" + UUID.randomUUID().toString().substring(0, 6).uppercase()
         val bill = Bill(billId, patient.id)
-        bill.items["Hospitalisation chambre ${room.roomNumber} ($type) - $days jours"] = room.dailyRate * days
+        bill.items["Hospitalisation chambre ${room.roomNumber} (${room.type}) - $days jours"] = room.dailyRate * days
         repository.saveBill(bill)
 
         patient.medicalHistory.add("Hospitalisation en chambre ${room.roomNumber} pour $days jours")
