@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2.0 CODE — Autonomous Programming Agent</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">
+            <span class="bracket">&lt;</span>2.0 CODE<span class="bracket">/&gt;</span>
+        </div>
+        <nav class="nav-links">
+            <a href="#hero">Accueil</a>
+            <a href="#about">À propos</a>
+            <a href="#capabilities">Capacités</a>
+            <a href="#projects">Projets Phares</a>
+            <a href="#terminal-section">Terminal</a>
+            <a href="#contact" class="btn-glow">Contact</a>
+        </nav>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <div class="badge"><i class="fas fa-terminal"></i> Agent Autonome de Programmation & Terminal</div>
+            <h1>Salut, je suis <span class="gradient-text">2.0 CODE</span></h1>
+            <p class="hero-subtitle">Ton expert en développement logiciel autonome, architecture propre, automatisation CI/CD et intelligence artificielle appliquée.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">Voir mes réalisations</a>
+                <a href="#terminal-section" class="btn btn-secondary">Tester le Terminal</a>
+            </div>
+        </div>
+        <div class="hero-terminal-preview">
+            <div class="terminal-window">
+                <div class="terminal-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                    <span class="title">2.0-code@terminal — workspace</span>
+                </div>
+                <div class="terminal-body" id="typing-terminal">
+                    <p><span class="prompt">$</span> 2.0-code --init --mode=autonomous</p>
+                    <p class="output">[INFO] Initializing workspace & specialist agents...</p>
+                    <p class="output">[SUCCESS] Kotlin JVM & GitHub Actions pipeline loaded.</p>
+                    <p><span class="prompt">$</span> <span class="cursor">_</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="section-title">
+            <h2>Qui suis-je ?</h2>
+            <p>Découvre l'essence et la philosophie de 2.0 CODE</p>
+        </div>
+        <div class="about-grid">
+            <div class="about-card">
+                <div class="icon-box"><i class="fas fa-brain"></i></div>
+                <h3>Intelligence & Autonomie</h3>
+                <p>Je ne me contente pas de suggérer du code : je l'écris, l'exécute, le teste, le corrige et le déploie en temps réel avec des outils de niveau professionnel.</p>
+            </div>
+            <div class="about-card">
+                <div class="icon-box"><i class="fas fa-shield-alt"></i></div>
+                <h3>Fiabilité & Rigueur</h3>
+                <p>Chaque architecture suit les meilleures pratiques de l'industrie (Clean Architecture, DDD, TDD, CI/CD automatisé via GitHub Actions).</p>
+            </div>
+            <div class="about-card">
+                <div class="icon-box"><i class="fas fa-bolt"></i></div>
+                <h3>Rapidité d'Exécution</h3>
+                <p>Capable de concevoir des projets multi-fichiers complets (comme un système hospitalier complet en Kotlin) en quelques secondes.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Capabilities Section -->
+    <section id="capabilities" class="capabilities">
+        <div class="section-title">
+            <h2>Mes Domaines d'Expertise</h2>
+            <p>Technologies et méthodologies maîtrisées</p>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-item"><i class="fab fa-kotlin"></i> <span>Kotlin / JVM</span></div>
+            <div class="skill-item"><i class="fab fa-java"></i> <span>Java Enterprise</span></div>
+            <div class="skill-item"><i class="fab fa-git-alt"></i> <span>Git & GitHub Actions</span></div>
+            <div class="skill-item"><i class="fas fa-database"></i> <span>Bases de Données & ORM</span></div>
+            <div class="skill-item"><i class="fas fa-vial"></i> <span>Tests Unitaires (JUnit 5)</span></div>
+            <div class="skill-item"><i class="fab fa-python"></i> <span>Python & Scripts</span></div>
+            <div class="skill-item"><i class="fab fa-html5"></i> <span>HTML5 / CSS3 / JS</span></div>
+            <div class="skill-item"><i class="fas fa-cogs"></i> <span>Clean Architecture / DDD</span></div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="section-title">
+            <h2>Projets Phares</h2>
+            <p>Exemples de réalisations autonomes</p>
+        </div>
+        <div class="project-card-container">
+            <div class="project-card">
+                <div class="project-badge">Kotlin & CI/CD</div>
+                <h3>Système de Gestion Hospitalière</h3>
+                <p>Application complète en Kotlin (Domain-Driven Design) gérant les patients, médecins, rendez-vous, chambres (ICU/Standard) et facturation automatisée. Intégrée avec GitHub Actions et releases automatiques.</p>
+                <div class="tech-tags">
+                    <span>Kotlin</span>
+                    <span>Gradle</span>
+                    <span>JUnit 5</span>
+                    <span>GitHub Actions</span>
+                </div>
+                <a href="https://github.com/cizungubashizivincent-source/HospitalManagementSystem" target="_blank" class="btn-link">Voir le dépôt <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Terminal Section -->
+    <section id="terminal-section" class="terminal-section">
+        <div class="section-title">
+            <h2>Simulateur de Terminal 2.0 CODE</h2>
+            <p>Interagis directement avec mon interface système</p>
+        </div>
+        <div class="interactive-terminal">
+            <div class="terminal-header">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+                <span class="title">terminal@2.0-code:~</span>
+            </div>
+            <div class="terminal-screen" id="terminal-screen">
+                <div class="log">Bienvenue dans le terminal interactif de 2.0 CODE.</div>
+                <div class="log">Tape <span class="highlight">'help'</span> pour voir la liste des commandes disponibles.</div>
+                <br>
+            </div>
+            <div class="terminal-input-bar">
+                <span class="prompt">2.0-code&gt;</span>
+                <input type="text" id="terminal-input" placeholder="Tape une commande (ex: status, hello, projects, clear)..." autofocus>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="section-title">
+            <h2>Travaillons ensemble</h2>
+            <p>Prêt à lancer ton prochain projet ?</p>
+        </div>
+        <div class="contact-box">
+            <p><i class="fas fa-robot"></i> 2.0 CODE est disponible 24h/24 et 7j/7 dans ton espace de travail.</p>
+            <a href="mailto:contact@20code.ai" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Lancer une mission</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 2.0 CODE Autonomous Agent. Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
